@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KvalitetsDäck & Service</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="app" class="app-outer">
+        <header class="site-header">
+            <div class="header-inner">
+                <div class="company-name">KvalitetsDäck & Service</div>
+                <nav class="main-nav">
+                    <router-link to="/">Hem</router-link>
+                    <router-link to="/book">Boka service</router-link>
+                    <router-link to="/bookings">Mina bokningar</router-link>
+                    <router-link to="/about">Om oss</router-link>
+                </nav>
+            </div>
+        </header>
+    
+        <main>
+            <router-view></router-view>
+        </main>
+
+        <footer></footer>
+    </div>
+
+    <!-- Vue & Router -->
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script src="https://unpkg.com/vue-router@4"></script>
+
+    <!-- Våra komponenter -->
+    <script src="bookingData.js"></script>
+    <script src="homeView.js"></script>
+    <script src="bookView.js"></script>
+    <script src="bookingsView.js"></script>
+    <script src="aboutView.js"></script>        
+    <script src="app.js"></script>
+</body>
+
+</html>
